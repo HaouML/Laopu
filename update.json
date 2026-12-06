@@ -1,0 +1,8 @@
+{
+    "changelog":  "测试更新通道：\n- 修复关于页样式与返回逻辑\n- 移除开屏动画\n- 插件列表文字对比度优化",
+    "versionName":  "3.0.1",
+    "sha256":  "653db70c98151b433d2f677844db60e6334ec0eedf2948a5825c09ea17733c84",
+    "versionCode":  31,
+    "mandatory":  false,
+    "url":  "https://github.com/HaouML/Laopu/releases/download/v3.0/Laopu-3.0.apk"
+}
