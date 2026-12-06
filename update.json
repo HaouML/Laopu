@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 63,
-      "versionName": "3.5.8",
+      "versionCode": 64,
+      "versionName": "3.5.9",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.8/Laopu-3.5.8.apk",
-      "sha256": "3962aaf8cacfa3e74b319f3a4914a917a930df810ca838d106e0838000407f05",
-      "changelog": "- 重写应用内更新下载：进度只增不回跳\n- 支持断点续传，切换页面不再打断下载\n- 下载完成自动安装，无需停留在更新页\n- 下载文件 SHA-256 校验失败会自动换镜像重试"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.9/Laopu-3.5.9.apk",
+      "sha256": "6ad66c74d34bf6c629921d26d002dd7b1594b88322916c2d3cb8134eceb784c9",
+      "changelog": "- 修复更新反复重下：清理损坏的断点缓存，校验失败不再复用\n- 进度只增不回跳，切换镜像时不再跳回 0\n- 安装改用系统安装器（ACTION_VIEW + FileProvider）\n- 下载与页面解耦，离开更新页仍会继续并在完成后提示安装"
     }
   },
-  "versionCode": 63,
-  "versionName": "3.5.8",
+  "versionCode": 64,
+  "versionName": "3.5.9",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.8/Laopu-3.5.8.apk",
-  "sha256": "3962aaf8cacfa3e74b319f3a4914a917a930df810ca838d106e0838000407f05",
-  "changelog": "- 重写应用内更新下载：进度只增不回跳\n- 支持断点续传，切换页面不再打断下载\n- 下载完成自动安装，无需停留在更新页\n- 下载文件 SHA-256 校验失败会自动换镜像重试"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.9/Laopu-3.5.9.apk",
+  "sha256": "6ad66c74d34bf6c629921d26d002dd7b1594b88322916c2d3cb8134eceb784c9",
+  "changelog": "- 修复更新反复重下：清理损坏的断点缓存，校验失败不再复用\n- 进度只增不回跳，切换镜像时不再跳回 0\n- 安装改用系统安装器（ACTION_VIEW + FileProvider）\n- 下载与页面解耦，离开更新页仍会继续并在完成后提示安装"
 }
