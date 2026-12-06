@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 47,
-      "versionName": "3.4.2",
+      "versionCode": 48,
+      "versionName": "3.4.3",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.2/Laopu-3.4.2.apk",
-      "sha256": "f16e06e4068bbd4aeda5217bb50ee5b6cd5a17f66f97e3c4919f9a38535a9696",
-      "changelog": "- 修复模块卡片点击后详情页为空的问题（回调参数绑定错误）\n- 修复版本号重复显示为「vv1.9.2」的问题\n- 详情页新增「本地：未安装/已安装」与「打开最新 Release 页面」按钮"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.3/Laopu-3.4.3.apk",
+      "sha256": "cb34b59e86f1cec66bc2cf6255e1425f4cdf83a4f870ab62419a657642e08260",
+      "changelog": "- 首页左右滑动均可打开设置，设置/子页面右滑返回上一页\n- 手势层改用截图亮度判断当前页面，修复右滑误进无关界面\n- 手势提示文案修正，加入切页缓入动画\n- 欢迎页仅在首次安装时显示\n- 欢迎页不再在每次更新后弹出\n- Root 模块商店安全锁说明字号提升\n- 发布工具从仓库移除，仅保留本地"
     }
   },
-  "versionCode": 47,
-  "versionName": "3.4.2",
+  "versionCode": 48,
+  "versionName": "3.4.3",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.2/Laopu-3.4.2.apk",
-  "sha256": "f16e06e4068bbd4aeda5217bb50ee5b6cd5a17f66f97e3c4919f9a38535a9696",
-  "changelog": "- 修复模块卡片点击后详情页为空的问题（回调参数绑定错误）\n- 修复版本号重复显示为「vv1.9.2」的问题\n- 详情页新增「本地：未安装/已安装」与「打开最新 Release 页面」按钮"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.3/Laopu-3.4.3.apk",
+  "sha256": "cb34b59e86f1cec66bc2cf6255e1425f4cdf83a4f870ab62419a657642e08260",
+  "changelog": "- 首页左右滑动均可打开设置，设置/子页面右滑返回上一页\n- 手势层改用截图亮度判断当前页面，修复右滑误进无关界面\n- 手势提示文案修正，加入切页缓入动画\n- 欢迎页仅在首次安装时显示\n- 欢迎页不再在每次更新后弹出\n- Root 模块商店安全锁说明字号提升\n- 发布工具从仓库移除，仅保留本地"
 }
