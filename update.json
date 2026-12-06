@@ -1,8 +1,8 @@
 {
-    "changelog":  "更新测试：\n- 应用内下载与安装验证",
-    "versionName":  "3.0.2",
+    "changelog":  "修复与优化：\n- 漏洞扫描授权确认后自动复制目标 IP\n- 插件列表与扫描结果高对比卡片\n- 注入式插件更新，覆盖升级保留数据",
+    "versionName":  "3.0.1",
     "sha256":  "ff0c4b8d9d1a234d7a7cbdfd3f9d744542e4502ed56037fcf9a240032b728c2c",
-    "versionCode":  32,
+    "versionCode":  31,
     "mandatory":  false,
     "url":  "https://github.com/HaouML/Laopu/releases/download/v3.0.1/Laopu-3.0.1.apk"
 }
