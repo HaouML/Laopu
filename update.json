@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 39,
-      "versionName": "3.3.4",
+      "versionCode": 41,
+      "versionName": "3.3.6",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.4/Laopu-3.3.4.apk",
-      "sha256": "ae228fb4930c06afc9137e2d05003864a2adda4063a863d8ef949a0717430e64",
-      "changelog": "- 设置页底部版本署名改为「老普（版本号）」，与应用品牌统一\n- 关于页「关于老普 / 用户协议」两行高度一致（已按 UI 层级复核）\n- 稳定性改进"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.6/Laopu-3.3.6.apk",
+      "sha256": "c0624585283eb1938b212b1e3aa1cbdee6467c040b4d6f89ec4986c7ccb10bca",
+      "changelog": "- 临时 Root 评估新增「平台与补丁提示」卡片（按芯片平台给出检索方向、补丁建议与正规方案）\n- 修复 3.3.5 临时 Root 页插件方法缺失导致的报错\n- 稳定性改进"
     }
   },
-  "versionCode": 39,
-  "versionName": "3.3.4",
+  "versionCode": 41,
+  "versionName": "3.3.6",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.4/Laopu-3.3.4.apk",
-  "sha256": "ae228fb4930c06afc9137e2d05003864a2adda4063a863d8ef949a0717430e64",
-  "changelog": "- 设置页底部版本署名改为「老普（版本号）」，与应用品牌统一\n- 关于页「关于老普 / 用户协议」两行高度一致（已按 UI 层级复核）\n- 稳定性改进"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.6/Laopu-3.3.6.apk",
+  "sha256": "c0624585283eb1938b212b1e3aa1cbdee6467c040b4d6f89ec4986c7ccb10bca",
+  "changelog": "- 临时 Root 评估新增「平台与补丁提示」卡片（按芯片平台给出检索方向、补丁建议与正规方案）\n- 修复 3.3.5 临时 Root 页插件方法缺失导致的报错\n- 稳定性改进"
 }
