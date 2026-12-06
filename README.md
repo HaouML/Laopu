@@ -59,7 +59,7 @@ java -cp ... SignApk3 out_aligned.apk out_signed.apk
 
 ## 发布更新
 
-见 [docs/RELEASING.md](docs/RELEASING.md)，或使用本地图形工具 `tools/LaopuPublisher.pyw`：
+见 [docs/RELEASING.md](docs/RELEASING.md)，或使用本地图形工具 `（本地工具，不随仓库分发）`：
 选择 APK → 自动读取版本号 → 选择通道 / 强制更新 → 发布（自动建 Release、上传资产、写入 `update.json`）。
 
 ## 用户协议
