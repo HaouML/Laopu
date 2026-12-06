@@ -1,8 +1,8 @@
 {
-    "changelog":  "老普 3.0 首个公开版本：\n- 全界面中文汉化\n- 插件商店（GitHub 抓取 + 安装前安全扫描）\n- Wi‑Fi 爆破字典（多镜像，免 VPN）\n- 漏洞扫描 / 反入侵监测\n- 协议 Gate 与独立关于页\n- 稳定签名，支持应用内自动更新",
-    "versionName":  "3.0",
-    "sha256":  "c5c2220827cda6c3780ad8e99f34941ff9017277039341597b18792f09edcaa0",
-    "versionCode":  30,
+    "changelog":  "修复与优化：\n- 漏洞扫描授权确认后自动复制目标 IP\n- 插件列表与扫描结果高对比卡片\n- 注入式插件更新，覆盖升级保留数据",
+    "versionName":  "3.0.1",
+    "sha256":  "ff0c4b8d9d1a234d7a7cbdfd3f9d744542e4502ed56037fcf9a240032b728c2c",
+    "versionCode":  31,
     "mandatory":  false,
-    "url":  "https://github.com/HaouML/Laopu/releases/download/v3.0/Laopu-3.0.apk"
+    "url":  "https://github.com/HaouML/Laopu/releases/download/v3.0.1/Laopu-3.0.1.apk"
 }
