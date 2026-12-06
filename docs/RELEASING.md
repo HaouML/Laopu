@@ -108,3 +108,17 @@ $env:GITHUB_TOKEN = "<你的 token>"
 - **安装失败（签名不一致）**：APK 不是用 `keys/` 下稳定密钥签的，或用户装的是更早的临时签名版本；需卸载重装一次。
 - **安装被拦截**：Android 需要「安装未知应用」权限，首次更新会跳转系统设置授权。
 - **强制更新无法跳过**：这是设计行为，由 `mandatory: true` 控制；发版时请谨慎使用。
+
+## 八、本地图形化发布工具（LaopuPublisher）
+
+仓库 `tools/` 下提供 Windows 图形化发布工具，适合不想手敲命令的场景：
+
+- 文件：`tools/LaopuPublisher.pyw`（Python 3 + tkinter，无需第三方库），双击 `tools/启动发布工具.bat` 即可运行。
+- 使用流程：
+  1. 点击「选择 APK」，工具会解析 APK 内 `AndroidManifest.xml` 的原始二进制，自动读取 `versionCode` 与 `versionName`（无需 aapt）。
+  2. 勾选「强制更新」可发布强制更新版本（不勾选为常规更新）。
+  3. 填写更新说明（每行一条）与 GitHub Token（classic，需 `repo` 权限）。
+  4. 点击「发布到 GitHub」。
+
+- 工具自动完成：计算 SHA-256 → 创建 tag/Release → 上传 `Laopu-<版本>.apk` → 更新仓库根目录 `update.json`。
+- Token 建议只保存在本机；不要把 Token 提交进仓库。仓库自带脚本 `scripts/release.ps1` 与 GUI 工具功能等价，二选一即可。
