@@ -83,11 +83,11 @@ adb shell dumpsys package com.droid.dolphy | Select-String versionName
 
 ## 五、一键发布脚本（推荐）
 
-仓库内 `scripts/release.ps1` 完成「创建 Release + 上传 APK + 写 update.json」：
+仓库内 `scripts/release.ps1` 完成「创建 Release + 上传 APK + 写 update.json」。常规更新省略 `-Mandatory`，强制更新加上 `-Mandatory`：
 
 ```powershell
 $env:GITHUB_TOKEN = "<你的 token>"
-.\scripts\release.ps1 -Apk .\Dolphy_build_signed.apk -Version 3.1 -VersionCode 31 -Mandatory $false -Changelog "修复若干问题`n新增功能"
+.\scripts\release.ps1 -Apk .\Dolphy_build_signed.apk -Version 3.1 -VersionCode 31 -Changelog "修复若干问题`n新增功能"
 ```
 
 脚本会：计算 SHA-256 → 创建 tag/Release → 上传资产 → 通过 Contents API 更新 `update.json`。
