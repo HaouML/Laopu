@@ -1,12 +1,12 @@
-# 一键发布：创建 GitHub Release、上传 APK、更新 update.json
+﻿# 一键发布：创建 GitHub Release、上传 APK、更新 update.json
 # 用法：
 #   $env:GITHUB_TOKEN = "<token>"
-#   .\scripts\release.ps1 -Apk .\Dolphy_build_signed.apk -Version 3.1 -VersionCode 31 -Mandatory $false -Changelog "修复问题`n新增功能"
+#   .\scripts\release.ps1 -Apk .\Dolphy_build_signed.apk -Version 3.1 -VersionCode 31 -Mandatory:$false -Changelog "修复问题`n新增功能"
 param(
     [Parameter(Mandatory = $true)][string]$Apk,
     [Parameter(Mandatory = $true)][string]$Version,
     [Parameter(Mandatory = $true)][int]$VersionCode,
-    [bool]$Mandatory = $false,
+    [switch]$Mandatory,
     [string]$Changelog = "",
     [string]$Owner = "HaouML",
     [string]$Repo = "Laopu",
@@ -52,7 +52,7 @@ $url = "https://github.com/$Owner/$Repo/releases/download/$tag/$assetName"
 $manifest = @{
     versionCode = $VersionCode
     versionName = $Version
-    mandatory   = $Mandatory
+    mandatory   = [bool]$Mandatory
     url         = $url
     sha256      = $sha
     changelog   = $Changelog
@@ -70,4 +70,4 @@ Write-Host ""
 Write-Host "发布完成："
 Write-Host "  下载地址: $url"
 Write-Host "  更新清单: https://raw.githubusercontent.com/$Owner/$Repo/main/update.json"
-Write-Host "  强制更新: $Mandatory"
+Write-Host "  强制更新: $([bool]$Mandatory)"
