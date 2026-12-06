@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 34,
-      "versionName": "3.2.2",
+      "versionCode": 35,
+      "versionName": "3.3.0",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.2.2/Laopu-3.2.2.apk",
-      "sha256": "163feba5fea530669409f533de3845f242bd295699de9ac29f6d5407687c0d7b",
-      "changelog": "- 新增稳定版/测试版双更新通道与独立强制通道\n- 新增远程用户协议同步（发布工具可直接更新协议）\n- 临时 Root 评估：新增机型建议、永久 Root 指引、字号优化\n- 关于页新增更新通道切换\n- 修复若干已知问题"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.0/Laopu-3.3.0.apk",
+      "sha256": "c48c2804eb21ecefb1df843b604ddd388c14c70979b469bf8436105407b9aebf",
+      "changelog": "- 新增「Root 模块商店」：识别 Magisk/KernelSU/APatch 与 LSPosed，内置开源模块目录\n- 模块下载后本地安全校验（脚本/危险命令扫描），安装前三步安全锁\n- 临时 Root 评估：字号放大，新增按机型搜索公开案例与永久 Root 指引\n- 更新下载改为三段并行（Range）+ 失败回退，SHA-256 校验\n- 发布工具修复首次发布 404，支持稳定/测试/强制通道与远程协议发布"
     }
   },
-  "versionCode": 34,
-  "versionName": "3.2.2",
+  "versionCode": 35,
+  "versionName": "3.3.0",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.2.2/Laopu-3.2.2.apk",
-  "sha256": "163feba5fea530669409f533de3845f242bd295699de9ac29f6d5407687c0d7b",
-  "changelog": "- 新增稳定版/测试版双更新通道与独立强制通道\n- 新增远程用户协议同步（发布工具可直接更新协议）\n- 临时 Root 评估：新增机型建议、永久 Root 指引、字号优化\n- 关于页新增更新通道切换\n- 修复若干已知问题"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.0/Laopu-3.3.0.apk",
+  "sha256": "c48c2804eb21ecefb1df843b604ddd388c14c70979b469bf8436105407b9aebf",
+  "changelog": "- 新增「Root 模块商店」：识别 Magisk/KernelSU/APatch 与 LSPosed，内置开源模块目录\n- 模块下载后本地安全校验（脚本/危险命令扫描），安装前三步安全锁\n- 临时 Root 评估：字号放大，新增按机型搜索公开案例与永久 Root 指引\n- 更新下载改为三段并行（Range）+ 失败回退，SHA-256 校验\n- 发布工具修复首次发布 404，支持稳定/测试/强制通道与远程协议发布"
 }
