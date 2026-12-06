@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 52,
-      "versionName": "3.4.7",
+      "versionCode": 53,
+      "versionName": "3.4.8",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.7/Laopu-3.4.7.apk",
-      "sha256": "8bb92046ad771c31bd9709393573ed6843c1f559295138f295a89b5c8d3ba580",
-      "changelog": "- 修复首页右上角设置按钮点击失效（手势层改为转发点击）\n- 首页新增「公告」按钮，点击直接查看最新公告\n- 手势改为按齿轮图标亮度判断首页/子页面，右滑不再误跳转\n- 设置页右滑返回首页、首页左右滑打开设置均恢复正常\n- 公告/更新/分享等沿用 3.4.6"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.8/Laopu-3.4.8.apk",
+      "sha256": "37cf21678287266d5f9ae3ef5b8ed4e192b0bddce39d209ba7854950f4949acf",
+      "changelog": "- 设置页「底部面板」改为「关于」，两个入口换成「关于老普」「用户协议」\n- 关于/协议入口与卡片行等高，点击直接打开\n- 首页公告按钮位置对齐顶栏，点击查看公告历史列表\n- 本地记录启动次数，每 10 次启动提醒一次捐赠\n- 公告历史从 GitHub announcements.json 拉取并缓存"
     }
   },
-  "versionCode": 52,
-  "versionName": "3.4.7",
+  "versionCode": 53,
+  "versionName": "3.4.8",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.7/Laopu-3.4.7.apk",
-  "sha256": "8bb92046ad771c31bd9709393573ed6843c1f559295138f295a89b5c8d3ba580",
-  "changelog": "- 修复首页右上角设置按钮点击失效（手势层改为转发点击）\n- 首页新增「公告」按钮，点击直接查看最新公告\n- 手势改为按齿轮图标亮度判断首页/子页面，右滑不再误跳转\n- 设置页右滑返回首页、首页左右滑打开设置均恢复正常\n- 公告/更新/分享等沿用 3.4.6"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.8/Laopu-3.4.8.apk",
+  "sha256": "37cf21678287266d5f9ae3ef5b8ed4e192b0bddce39d209ba7854950f4949acf",
+  "changelog": "- 设置页「底部面板」改为「关于」，两个入口换成「关于老普」「用户协议」\n- 关于/协议入口与卡片行等高，点击直接打开\n- 首页公告按钮位置对齐顶栏，点击查看公告历史列表\n- 本地记录启动次数，每 10 次启动提醒一次捐赠\n- 公告历史从 GitHub announcements.json 拉取并缓存"
 }
