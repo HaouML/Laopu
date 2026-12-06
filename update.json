@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 56,
-      "versionName": "3.5.1",
+      "versionCode": 57,
+      "versionName": "3.5.2",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.1/Laopu-3.5.1.apk",
-      "sha256": "19ed7e3451256ec7449b0c536e09e01ba9b031f54e0e4dd8d5a5d326ee3485c6",
-      "changelog": "- 公告弹窗关闭后立即清空待展示队列，不再残留遮罩\n- 公告详情「返回列表」回到公告历史，不再退回主页\n- 公告弹窗改为单实例，避免重复弹出"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.2/Laopu-3.5.2.apk",
+      "sha256": "111f1486d49a1248d0b4e30580d755455f31de452915081ff641fc26068ac6cc",
+      "changelog": "- 捐赠改为与公告同款的底部弹窗（含二维码），不再跳整页\n- 首次进入首页时提示公告入口位置（只提示一次）\n- 公告只在有新公告时自动弹出，旧公告不再重复打扰\n- 公告关闭后清空待展示队列，不再残留遮罩"
     }
   },
-  "versionCode": 56,
-  "versionName": "3.5.1",
+  "versionCode": 57,
+  "versionName": "3.5.2",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.1/Laopu-3.5.1.apk",
-  "sha256": "19ed7e3451256ec7449b0c536e09e01ba9b031f54e0e4dd8d5a5d326ee3485c6",
-  "changelog": "- 公告弹窗关闭后立即清空待展示队列，不再残留遮罩\n- 公告详情「返回列表」回到公告历史，不再退回主页\n- 公告弹窗改为单实例，避免重复弹出"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.2/Laopu-3.5.2.apk",
+  "sha256": "111f1486d49a1248d0b4e30580d755455f31de452915081ff641fc26068ac6cc",
+  "changelog": "- 捐赠改为与公告同款的底部弹窗（含二维码），不再跳整页\n- 首次进入首页时提示公告入口位置（只提示一次）\n- 公告只在有新公告时自动弹出，旧公告不再重复打扰\n- 公告关闭后清空待展示队列，不再残留遮罩"
 }
