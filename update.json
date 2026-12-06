@@ -1,8 +1,8 @@
 {
-    "changelog":  "修复与优化：\n- 漏洞扫描授权确认后自动复制目标 IP\n- 插件列表与扫描结果高对比卡片\n- 注入式插件更新，覆盖升级保留数据",
-    "versionName":  "3.0.1",
-    "sha256":  "ff0c4b8d9d1a234d7a7cbdfd3f9d744542e4502ed56037fcf9a240032b728c2c",
-    "versionCode":  31,
-    "mandatory":  false,
-    "url":  "https://github.com/HaouML/Laopu/releases/download/v3.0.1/Laopu-3.0.1.apk"
+  "versionCode": 32,
+  "versionName": "3.1.0",
+  "mandatory": false,
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.1.0/Laopu-3.1.0.apk",
+  "sha256": "ddd6d3f127fca2941c2986deaa8f146f97669c2bd57338f33dd6e01a63f8c85e",
+  "changelog": "- 首页改为功能页，默认使用磁贴视图\n- 新增 Root 增强插件，支持 Magisk / KernelSU / APatch / SuperSU\n- 漏洞扫描：授权页提示目标并自动复制 IP，再直达攻击页\n- 用户协议重写，内容授权改为 CC BY-NC 4.0\n- 设置页「护照」卡片改为「我的档案」\n- 插件列表与详情页文字对比度优化\n- 更新下载改为直连优先、失败自动回退镜像"
 }
