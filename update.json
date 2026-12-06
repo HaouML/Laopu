@@ -1,8 +1,21 @@
 {
-  "versionCode": 32,
-  "versionName": "3.1.0",
+  "schema": 2,
+  "channels": {
+    "stable": {
+      "versionCode": 34,
+      "versionName": "3.2.2",
+      "mandatory": false,
+      "channel": "stable",
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.2.2/Laopu-3.2.2.apk",
+      "sha256": "163feba5fea530669409f533de3845f242bd295699de9ac29f6d5407687c0d7b",
+      "changelog": "- 新增稳定版/测试版双更新通道与独立强制通道\n- 新增远程用户协议同步（发布工具可直接更新协议）\n- 临时 Root 评估：新增机型建议、永久 Root 指引、字号优化\n- 关于页新增更新通道切换\n- 修复若干已知问题"
+    }
+  },
+  "versionCode": 34,
+  "versionName": "3.2.2",
   "mandatory": false,
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.1.0/Laopu-3.1.0.apk",
-  "sha256": "ddd6d3f127fca2941c2986deaa8f146f97669c2bd57338f33dd6e01a63f8c85e",
-  "changelog": "- 首页改为功能页，默认使用磁贴视图\n- 新增 Root 增强插件，支持 Magisk / KernelSU / APatch / SuperSU\n- 漏洞扫描：授权页提示目标并自动复制 IP，再直达攻击页\n- 用户协议重写，内容授权改为 CC BY-NC 4.0\n- 设置页「护照」卡片改为「我的档案」\n- 插件列表与详情页文字对比度优化\n- 更新下载改为直连优先、失败自动回退镜像"
+  "channel": "stable",
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.2.2/Laopu-3.2.2.apk",
+  "sha256": "163feba5fea530669409f533de3845f242bd295699de9ac29f6d5407687c0d7b",
+  "changelog": "- 新增稳定版/测试版双更新通道与独立强制通道\n- 新增远程用户协议同步（发布工具可直接更新协议）\n- 临时 Root 评估：新增机型建议、永久 Root 指引、字号优化\n- 关于页新增更新通道切换\n- 修复若干已知问题"
 }
