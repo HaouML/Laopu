@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 44,
-      "versionName": "3.3.9",
+      "versionCode": 47,
+      "versionName": "3.4.2",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.9/Laopu-3.3.9.apk",
-      "sha256": "7282558fbd842f8540ef1c2dab2923acacb11329f3e5c9dd4572ee7badd043df",
-      "changelog": "- Root 模块商店：「已安装模块」改为可展开/折叠，显示数量与本地版本\n- 模块卡片内继续显示「已安装 vX · 可更新 vY」\n- 稳定性改进"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.2/Laopu-3.4.2.apk",
+      "sha256": "f16e06e4068bbd4aeda5217bb50ee5b6cd5a17f66f97e3c4919f9a38535a9696",
+      "changelog": "- 修复模块卡片点击后详情页为空的问题（回调参数绑定错误）\n- 修复版本号重复显示为「vv1.9.2」的问题\n- 详情页新增「本地：未安装/已安装」与「打开最新 Release 页面」按钮"
     }
   },
-  "versionCode": 44,
-  "versionName": "3.3.9",
+  "versionCode": 47,
+  "versionName": "3.4.2",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.9/Laopu-3.3.9.apk",
-  "sha256": "7282558fbd842f8540ef1c2dab2923acacb11329f3e5c9dd4572ee7badd043df",
-  "changelog": "- Root 模块商店：「已安装模块」改为可展开/折叠，显示数量与本地版本\n- 模块卡片内继续显示「已安装 vX · 可更新 vY」\n- 稳定性改进"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.2/Laopu-3.4.2.apk",
+  "sha256": "f16e06e4068bbd4aeda5217bb50ee5b6cd5a17f66f97e3c4919f9a38535a9696",
+  "changelog": "- 修复模块卡片点击后详情页为空的问题（回调参数绑定错误）\n- 修复版本号重复显示为「vv1.9.2」的问题\n- 详情页新增「本地：未安装/已安装」与「打开最新 Release 页面」按钮"
 }
