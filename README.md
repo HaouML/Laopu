@@ -69,7 +69,9 @@
 
 ## License
 
-本仓库中的汉化文本、插件与构建脚本以 MIT 协议发布；原应用及其资源遵循其原始许可证（GNU GPL）。详见 [LICENSE](LICENSE)。
+本仓库中的原创文档、界面文案、插件与构建/发布脚本采用 **CC BY-NC 4.0**（署名-非商业性使用 4.0 国际）协议发布：你可以出于非商业目的复制、传播与修改，但须署名「老普 / HaouML」并保留协议链接，且不得用于商业用途。
+
+上游开源组件（Kotlin、AndroidX、Jetpack Compose、Chaquopy、OkHttp、Room、Shizuku、Flipper Zero 固件与 IRDB、SecLists 等）遵循其各自许可。协议全文见 [LICENSE](LICENSE) 或 https://creativecommons.org/licenses/by-nc/4.0/deed.zh 。
 
 ## 更新与发布
 
