@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 43,
-      "versionName": "3.3.8",
+      "versionCode": 44,
+      "versionName": "3.3.9",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.8/Laopu-3.3.8.apk",
-      "sha256": "80dfcf8937b40e33ff253de219f7516e7a65a9cb9216f1aed307b2bc597c7e39",
-      "changelog": "- Root 模块商店：下载前对多个加速源做测速，自动选择最快源，失败自动回退\n- 新增「已安装模块」区块，展示模块 id 与本地版本\n- 模块列表解析与更新检测稳定性改进"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.9/Laopu-3.3.9.apk",
+      "sha256": "7282558fbd842f8540ef1c2dab2923acacb11329f3e5c9dd4572ee7badd043df",
+      "changelog": "- Root 模块商店：「已安装模块」改为可展开/折叠，显示数量与本地版本\n- 模块卡片内继续显示「已安装 vX · 可更新 vY」\n- 稳定性改进"
     }
   },
-  "versionCode": 43,
-  "versionName": "3.3.8",
+  "versionCode": 44,
+  "versionName": "3.3.9",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.8/Laopu-3.3.8.apk",
-  "sha256": "80dfcf8937b40e33ff253de219f7516e7a65a9cb9216f1aed307b2bc597c7e39",
-  "changelog": "- Root 模块商店：下载前对多个加速源做测速，自动选择最快源，失败自动回退\n- 新增「已安装模块」区块，展示模块 id 与本地版本\n- 模块列表解析与更新检测稳定性改进"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.9/Laopu-3.3.9.apk",
+  "sha256": "7282558fbd842f8540ef1c2dab2923acacb11329f3e5c9dd4572ee7badd043df",
+  "changelog": "- Root 模块商店：「已安装模块」改为可展开/折叠，显示数量与本地版本\n- 模块卡片内继续显示「已安装 vX · 可更新 vY」\n- 稳定性改进"
 }
