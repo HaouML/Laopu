@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 35,
-      "versionName": "3.3.0",
+      "versionCode": 36,
+      "versionName": "3.3.1",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.0/Laopu-3.3.0.apk",
-      "sha256": "c48c2804eb21ecefb1df843b604ddd388c14c70979b469bf8436105407b9aebf",
-      "changelog": "- 新增「Root 模块商店」：识别 Magisk/KernelSU/APatch 与 LSPosed，内置开源模块目录\n- 模块下载后本地安全校验（脚本/危险命令扫描），安装前三步安全锁\n- 临时 Root 评估：字号放大，新增按机型搜索公开案例与永久 Root 指引\n- 更新下载改为三段并行（Range）+ 失败回退，SHA-256 校验\n- 发布工具修复首次发布 404，支持稳定/测试/强制通道与远程协议发布"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.1/Laopu-3.3.1.apk",
+      "sha256": "d249803f7a2e423100b17bf9ea6665560eb810d1fcae97816ad97f502c073ae2",
+      "changelog": "- 新增：首页左边缘右滑打开设置（首次进入有提示）\n- 新增：Root 模块商店（管理器/LSPosed 识别、开源目录、安全校验、三步安装锁、更新检测）\n- 优化：临时 Root 评估字号与「按机型搜索案例」\n- 优化：更新下载三段并行 + 失败回退，SHA-256 校验\n- 修复：发布工具首次发布 404、通道与协议同步"
     }
   },
-  "versionCode": 35,
-  "versionName": "3.3.0",
+  "versionCode": 36,
+  "versionName": "3.3.1",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.0/Laopu-3.3.0.apk",
-  "sha256": "c48c2804eb21ecefb1df843b604ddd388c14c70979b469bf8436105407b9aebf",
-  "changelog": "- 新增「Root 模块商店」：识别 Magisk/KernelSU/APatch 与 LSPosed，内置开源模块目录\n- 模块下载后本地安全校验（脚本/危险命令扫描），安装前三步安全锁\n- 临时 Root 评估：字号放大，新增按机型搜索公开案例与永久 Root 指引\n- 更新下载改为三段并行（Range）+ 失败回退，SHA-256 校验\n- 发布工具修复首次发布 404，支持稳定/测试/强制通道与远程协议发布"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.1/Laopu-3.3.1.apk",
+  "sha256": "d249803f7a2e423100b17bf9ea6665560eb810d1fcae97816ad97f502c073ae2",
+  "changelog": "- 新增：首页左边缘右滑打开设置（首次进入有提示）\n- 新增：Root 模块商店（管理器/LSPosed 识别、开源目录、安全校验、三步安装锁、更新检测）\n- 优化：临时 Root 评估字号与「按机型搜索案例」\n- 优化：更新下载三段并行 + 失败回退，SHA-256 校验\n- 修复：发布工具首次发布 404、通道与协议同步"
 }
