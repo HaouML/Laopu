@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 53,
-      "versionName": "3.4.8",
+      "versionCode": 54,
+      "versionName": "3.4.9",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.8/Laopu-3.4.8.apk",
-      "sha256": "37cf21678287266d5f9ae3ef5b8ed4e192b0bddce39d209ba7854950f4949acf",
-      "changelog": "- 设置页「底部面板」改为「关于」，两个入口换成「关于老普」「用户协议」\n- 关于/协议入口与卡片行等高，点击直接打开\n- 首页公告按钮位置对齐顶栏，点击查看公告历史列表\n- 本地记录启动次数，每 10 次启动提醒一次捐赠\n- 公告历史从 GitHub announcements.json 拉取并缓存"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.9/Laopu-3.4.9.apk",
+      "sha256": "2b8f92df0e085ff382423460aadf57c02ab82138311358def83caa81a222fdc8",
+      "changelog": "- 移除顶栏公告按钮，改为点击首页横幅查看公告历史\n- 公告历史列表显示所有已发布公告（标题/时间/摘要）\n- 修正设置页「关于老普」「用户协议」两个独立入口的点击\n- 手势层重写：首页左右滑开设置、子页面右滑返回，点击不再被吞\n- 启动次数每 10 次提醒捐赠"
     }
   },
-  "versionCode": 53,
-  "versionName": "3.4.8",
+  "versionCode": 54,
+  "versionName": "3.4.9",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.8/Laopu-3.4.8.apk",
-  "sha256": "37cf21678287266d5f9ae3ef5b8ed4e192b0bddce39d209ba7854950f4949acf",
-  "changelog": "- 设置页「底部面板」改为「关于」，两个入口换成「关于老普」「用户协议」\n- 关于/协议入口与卡片行等高，点击直接打开\n- 首页公告按钮位置对齐顶栏，点击查看公告历史列表\n- 本地记录启动次数，每 10 次启动提醒一次捐赠\n- 公告历史从 GitHub announcements.json 拉取并缓存"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.9/Laopu-3.4.9.apk",
+  "sha256": "2b8f92df0e085ff382423460aadf57c02ab82138311358def83caa81a222fdc8",
+  "changelog": "- 移除顶栏公告按钮，改为点击首页横幅查看公告历史\n- 公告历史列表显示所有已发布公告（标题/时间/摘要）\n- 修正设置页「关于老普」「用户协议」两个独立入口的点击\n- 手势层重写：首页左右滑开设置、子页面右滑返回，点击不再被吞\n- 启动次数每 10 次提醒捐赠"
 }
