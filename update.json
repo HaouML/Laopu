@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 59,
-      "versionName": "3.5.4",
+      "versionCode": 60,
+      "versionName": "3.5.5",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.4/Laopu-3.5.4.apk",
-      "sha256": "25e854d2b4645576fa893bae377a5ffd1429743fb9d9d373ccf54fa221b836bd",
-      "changelog": "- 检测欢迎页关闭后再投递公告入口提示（不再按固定秒数）\n- 首次安装顺序：用户协议 → 欢迎页 → 公告入口提示 → 公告\n- 公告在欢迎页关闭前不弹出，避免遮挡\n- 弹窗串行队列保留，同一时间只显示一个"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.5/Laopu-3.5.5.apk",
+      "sha256": "e80680917b3cf96abbd328b035bbd71ce30dc13c12bb4d7e638d643e61726a14",
+      "changelog": "- 新增启动权限页：首次打开先申请通知/定位/蓝牙权限\n- 权限申请完成后才进入用户协议门禁\n- 权限全部允许后进入欢迎页 → 公告入口提示 → 公告\n- 已有用户不受影响，后续启动不再重复申请"
     }
   },
-  "versionCode": 59,
-  "versionName": "3.5.4",
+  "versionCode": 60,
+  "versionName": "3.5.5",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.4/Laopu-3.5.4.apk",
-  "sha256": "25e854d2b4645576fa893bae377a5ffd1429743fb9d9d373ccf54fa221b836bd",
-  "changelog": "- 检测欢迎页关闭后再投递公告入口提示（不再按固定秒数）\n- 首次安装顺序：用户协议 → 欢迎页 → 公告入口提示 → 公告\n- 公告在欢迎页关闭前不弹出，避免遮挡\n- 弹窗串行队列保留，同一时间只显示一个"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.5/Laopu-3.5.5.apk",
+  "sha256": "e80680917b3cf96abbd328b035bbd71ce30dc13c12bb4d7e638d643e61726a14",
+  "changelog": "- 新增启动权限页：首次打开先申请通知/定位/蓝牙权限\n- 权限申请完成后才进入用户协议门禁\n- 权限全部允许后进入欢迎页 → 公告入口提示 → 公告\n- 已有用户不受影响，后续启动不再重复申请"
 }
