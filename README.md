@@ -70,3 +70,9 @@
 ## License
 
 本仓库中的汉化文本、插件与构建脚本以 MIT 协议发布；原应用及其资源遵循其原始许可证（GNU GPL）。详见 [LICENSE](LICENSE)。
+
+## 更新与发布
+
+- 客户端启动时自动从 GitHub 拉取更新（常规 / 强制）。
+- 发布流程与一键脚本见 [docs/RELEASING.md](docs/RELEASING.md)。
+- 更新清单：[update.json](update.json)。
