@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 48,
-      "versionName": "3.4.3",
+      "versionCode": 49,
+      "versionName": "3.4.4",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.3/Laopu-3.4.3.apk",
-      "sha256": "cb34b59e86f1cec66bc2cf6255e1425f4cdf83a4f870ab62419a657642e08260",
-      "changelog": "- 首页左右滑动均可打开设置，设置/子页面右滑返回上一页\n- 手势层改用截图亮度判断当前页面，修复右滑误进无关界面\n- 手势提示文案修正，加入切页缓入动画\n- 欢迎页仅在首次安装时显示\n- 欢迎页不再在每次更新后弹出\n- Root 模块商店安全锁说明字号提升\n- 发布工具从仓库移除，仅保留本地"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.4/Laopu-3.4.4.apk",
+      "sha256": "1491b977c8094d905022d8e580369b0da8da32ebec71f3ddb083cdf7ad584699",
+      "changelog": "- Root 模块目录：仓库无 Latest Release 时回退到 Releases 列表\n- 修复部分模块（如 Play Integrity Fix）始终显示「未获取版本」\n- 欢迎页在版本升级后不再弹出（仅首次安装显示）\n- 手势返回与设置开关沿用 3.4.3 逻辑"
     }
   },
-  "versionCode": 48,
-  "versionName": "3.4.3",
+  "versionCode": 49,
+  "versionName": "3.4.4",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.3/Laopu-3.4.3.apk",
-  "sha256": "cb34b59e86f1cec66bc2cf6255e1425f4cdf83a4f870ab62419a657642e08260",
-  "changelog": "- 首页左右滑动均可打开设置，设置/子页面右滑返回上一页\n- 手势层改用截图亮度判断当前页面，修复右滑误进无关界面\n- 手势提示文案修正，加入切页缓入动画\n- 欢迎页仅在首次安装时显示\n- 欢迎页不再在每次更新后弹出\n- Root 模块商店安全锁说明字号提升\n- 发布工具从仓库移除，仅保留本地"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.4.4/Laopu-3.4.4.apk",
+  "sha256": "1491b977c8094d905022d8e580369b0da8da32ebec71f3ddb083cdf7ad584699",
+  "changelog": "- Root 模块目录：仓库无 Latest Release 时回退到 Releases 列表\n- 修复部分模块（如 Play Integrity Fix）始终显示「未获取版本」\n- 欢迎页在版本升级后不再弹出（仅首次安装显示）\n- 手势返回与设置开关沿用 3.4.3 逻辑"
 }
