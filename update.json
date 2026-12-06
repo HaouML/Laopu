@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 41,
-      "versionName": "3.3.6",
+      "versionCode": 42,
+      "versionName": "3.3.7",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.6/Laopu-3.3.6.apk",
-      "sha256": "c0624585283eb1938b212b1e3aa1cbdee6467c040b4d6f89ec4986c7ccb10bca",
-      "changelog": "- 临时 Root 评估新增「平台与补丁提示」卡片（按芯片平台给出检索方向、补丁建议与正规方案）\n- 修复 3.3.5 临时 Root 页插件方法缺失导致的报错\n- 稳定性改进"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.7/Laopu-3.3.7.apk",
+      "sha256": "0229c03019d20f56b44fbedeec7b9132c8c8d2c4b4ec67b7e1d5b54f06ac474c",
+      "changelog": "- Root 模块商店：读取已安装模块的真实版本（/data/adb/modules/*/module.prop），与仓库最新 Release 对比并标注「可更新」\n- 修复模块列表文本解析（兼容非 JSON 输出）\n- 新增「检查更新」按钮\n- 稳定性改进"
     }
   },
-  "versionCode": 41,
-  "versionName": "3.3.6",
+  "versionCode": 42,
+  "versionName": "3.3.7",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.6/Laopu-3.3.6.apk",
-  "sha256": "c0624585283eb1938b212b1e3aa1cbdee6467c040b4d6f89ec4986c7ccb10bca",
-  "changelog": "- 临时 Root 评估新增「平台与补丁提示」卡片（按芯片平台给出检索方向、补丁建议与正规方案）\n- 修复 3.3.5 临时 Root 页插件方法缺失导致的报错\n- 稳定性改进"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.7/Laopu-3.3.7.apk",
+  "sha256": "0229c03019d20f56b44fbedeec7b9132c8c8d2c4b4ec67b7e1d5b54f06ac474c",
+  "changelog": "- Root 模块商店：读取已安装模块的真实版本（/data/adb/modules/*/module.prop），与仓库最新 Release 对比并标注「可更新」\n- 修复模块列表文本解析（兼容非 JSON 输出）\n- 新增「检查更新」按钮\n- 稳定性改进"
 }
