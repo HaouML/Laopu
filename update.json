@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 55,
-      "versionName": "3.5.0",
+      "versionCode": 56,
+      "versionName": "3.5.1",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.0/Laopu-3.5.0.apk",
-      "sha256": "198cbe98fa2d172d945044fe5f45bc3a358f3b2ed047d6c325a2d5f2bbd7dcd9",
-      "changelog": "- 点击公告历史条目展开正文，可返回列表\n- 公告历史直接读取仓库 announcements.json，仓库没有的不显示\n- 「关于老普」改用信息图标、「用户协议」改用文档图标并去掉错误副标题\n- 关于页系统返回键改为回到应用，不再退出\n- 本地发布工具支持发布公告并同步公告历史"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.1/Laopu-3.5.1.apk",
+      "sha256": "19ed7e3451256ec7449b0c536e09e01ba9b031f54e0e4dd8d5a5d326ee3485c6",
+      "changelog": "- 公告弹窗关闭后立即清空待展示队列，不再残留遮罩\n- 公告详情「返回列表」回到公告历史，不再退回主页\n- 公告弹窗改为单实例，避免重复弹出"
     }
   },
-  "versionCode": 55,
-  "versionName": "3.5.0",
+  "versionCode": 56,
+  "versionName": "3.5.1",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.0/Laopu-3.5.0.apk",
-  "sha256": "198cbe98fa2d172d945044fe5f45bc3a358f3b2ed047d6c325a2d5f2bbd7dcd9",
-  "changelog": "- 点击公告历史条目展开正文，可返回列表\n- 公告历史直接读取仓库 announcements.json，仓库没有的不显示\n- 「关于老普」改用信息图标、「用户协议」改用文档图标并去掉错误副标题\n- 关于页系统返回键改为回到应用，不再退出\n- 本地发布工具支持发布公告并同步公告历史"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.5.1/Laopu-3.5.1.apk",
+  "sha256": "19ed7e3451256ec7449b0c536e09e01ba9b031f54e0e4dd8d5a5d326ee3485c6",
+  "changelog": "- 公告弹窗关闭后立即清空待展示队列，不再残留遮罩\n- 公告详情「返回列表」回到公告历史，不再退回主页\n- 公告弹窗改为单实例，避免重复弹出"
 }
