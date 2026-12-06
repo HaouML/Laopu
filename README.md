@@ -1,80 +1,72 @@
 # 老普 · Laopu
 
-> Dolphy 汉化版 —— 面向学习、研究与**授权**测试的 Android 移动渗透测试工具箱。
-
-老普基于开源项目 Dolphy 深度汉化与定制：全界面中文、内置插件商店、Wi‑Fi 爆破字典、漏洞扫描与反入侵监测，并支持从 GitHub 自动更新（常规更新 / 强制更新）。
-
-**仅供学习与授权测试使用。请勿用于任何未授权的设备、网络或他人系统。**
+> Dolphy 汉化增强版 · 面向安全研究者与无线电爱好者的 Android 移动渗透测试工具箱  
+> **仅供学习、研究与已授权测试使用**
 
 ![icon](icon.png)
 
-## 功能特性
+[![Release](https://img.shields.io/github/v/release/HaouML/Laopu?label=release&color=blue)](https://github.com/HaouML/Laopu/releases)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/)
+[![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-green)](https://www.android.com/)
 
-- **全中文界面**：资源字符串与硬编码文案均已汉化，默认中文，无需切换语言。
-- **红外**：Flipper-IRDB 遥控库、TV Be Gone、红外干扰器、万能遥控器。
-- **蓝牙**：BLE 广播轰炸、配对轰炸、蓝牙干扰器、BadUSB / HID 键盘、音频相关工具。
-- **Wi‑Fi**：网络扫描、DoS 测试、密码爆破；内置「Wi‑Fi 爆破字典」插件，可从 SecLists 等公开仓库爬取字典并导入密码组。
-- **漏洞扫描**：局域网 / 路由器网关 / Wi‑Fi / 蓝牙风险扫描，按端口与公开特征匹配已知漏洞（含 CVE 提示），并提供带授权确认的攻击跳转。
-- **反入侵监测**：检测 ARP 异常、网关 MAC 变化、BLE 广播轰炸等可疑迹象。
-- **插件商店**：从 GitHub 抓取 `.dolphyplugin` 插件，安装前做静态安全扫描；下载支持多镜像，无需 VPN。
-- **自动更新**：应用启动时检查 GitHub 仓库更新，支持常规更新与强制更新。
+---
 
-## 下载与安装
+## 简介
 
-1. 前往 [Releases](https://github.com/HaouML/Laopu/releases) 下载最新 `Laopu-<版本>.apk`。
-2. 若已安装旧版本，可直接覆盖安装（签名固定，支持原地升级）。
-3. 首次启动需阅读并同意用户协议；随后按提示授予蓝牙、定位、通知等权限。
+老普基于 **Dolphy** 深度汉化与功能增强，保留原版的红外、BLE、NFC、Wi‑Fi 与局域网测试能力，并加入了插件商店、密码字典、漏洞扫描、反入侵监测、Root 工具与自动更新通道。
 
-> 系统要求：Android 8.0（API 26）及以上。
+- 默认中文，首页即功能磁贴大厅
+- 内置插件商店与 Wi‑Fi 爆破字典（多镜像、免 VPN）
+- 漏洞扫描：局域网 / 路由器网关 / Wi‑Fi / 蓝牙
+- Root 工具：Root 增强、临时 Root 评估（不含漏洞利用代码）
+- 协议强制阅读、独立关于页、CC BY‑NC 4.0 授权
+- 稳定版 / 测试版双通道更新，强制更新独立通道
 
-## 更新机制
+## 功能
 
-- 客户端读取仓库根目录的 [`update.json`](update.json)，与本地 `versionCode` 比较。
-- `mandatory: false`：常规更新，用户可选择「稍后提醒」。
-- `mandatory: true`：强制更新，界面不可取消，必须完成安装。
-- 下载支持 `gh-proxy.com`、`ghproxy.net`、`ghfast.top`、`raw.gitmirror.com` 与直连多镜像回退，并校验 SHA-256。
+| 模块 | 说明 |
+| --- | --- |
+| 红外 | Flipper‑IRDB 遥控库、万能遥控器、红外干扰 |
+| 蓝牙 | BLE 广播轰炸、配对轰炸、音频劫持、HID 键盘、NRF 扫描、干扰器 |
+| Wi‑Fi | 网络扫描、DoS、密码爆破、密码字典导入 |
+| 网络 | 局域网扫描、SmartTV 投屏、漏洞扫描、反入侵监测 |
+| 插件 | GitHub 插件商店、插件安全扫描、Wi‑Fi 字典插件 |
+| Root | Root 增强、临时 Root 评估（三层安全确认） |
 
-`update.json` 格式：
+## 更新通道
 
-```json
-{
-  "versionCode": 30,
-  "versionName": "3.0",
-  "mandatory": false,
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.0/Laopu-3.0.apk",
-  "sha256": "<apk sha256>",
-  "changelog": "更新内容…"
-}
+- **稳定版（stable）**：正式发布，默认通道
+- **测试版（beta）**：版本号带 `beta` 后缀，功能更早但不保证稳定
+- **强制通道（forced）**：独立于前两者，检测到即强制更新
+
+在「设置 → 关于老普 → 更新」中切换稳定版 / 测试版。
+
+## 安装
+
+1. 从 [Releases](https://github.com/HaouML/Laopu/releases) 下载最新 APK
+2. 卸载旧版（签名不同）后安装
+3. 首次启动阅读并同意用户协议
+
+## 构建
+
+```bash
+python build_java.py                     # 编译 Java 扩展并生成 classes4.dex
+java -jar apktool3.jar b -f decoded3 -o out.apk
+python inject_dex.py out.apk java_dex/classes.dex out2.apk
+zipalign -p -f 4 out2.apk out_aligned.apk
+java -cp ... SignApk3 out_aligned.apk out_signed.apk
 ```
 
-## 开源组件
+## 发布更新
 
-- Kotlin / AndroidX / Jetpack Compose
-- Chaquopy（Python 运行时）
-- OkHttp / Room
-- Shizuku
-- Flipper Zero 固件与 IRDB 红外数据库
-- SecLists 密码字典
-- Material Design 3 设计规范
+见 [docs/RELEASING.md](docs/RELEASING.md)，或使用本地图形工具 `tools/LaopuPublisher.pyw`：
+选择 APK → 自动读取版本号 → 选择通道 / 强制更新 → 发布（自动建 Release、上传资产、写入 `update.json`）。
+
+## 用户协议
+
+本项目的原创界面文案、文档与构建脚本采用 **CC BY‑NC 4.0** 授权；上游开源组件遵循各自许可。  
+协议全文见 [`agreement.json`](agreement.json)，应用内与仓库保持同步。
 
 ## 免责声明
 
-本应用仅供安全研究、教学与**已获得书面授权的**测试使用。使用者应遵守所在地法律法规；任何未经授权的扫描、干扰、劫持、爆破或攻击行为均可能违法，责任由使用者自行承担。项目维护者不对因使用本应用造成的任何直接或间接损失负责。
-
-## 致谢
-
-- 原项目 Dolphy 及其开发者
-- Flipper Zero、IRDB、SecLists 等开源社区
-- 汉化与定制：HaouML
-
-## License
-
-本仓库中的原创文档、界面文案、插件与构建/发布脚本采用 **CC BY-NC 4.0**（署名-非商业性使用 4.0 国际）协议发布：你可以出于非商业目的复制、传播与修改，但须署名「老普 / HaouML」并保留协议链接，且不得用于商业用途。
-
-上游开源组件（Kotlin、AndroidX、Jetpack Compose、Chaquopy、OkHttp、Room、Shizuku、Flipper Zero 固件与 IRDB、SecLists 等）遵循其各自许可。协议全文见 [LICENSE](LICENSE) 或 https://creativecommons.org/licenses/by-nc/4.0/deed.zh 。
-
-## 更新与发布
-
-- 客户端启动时自动从 GitHub 拉取更新（常规 / 强制）。
-- 发布流程与一键脚本见 [docs/RELEASING.md](docs/RELEASING.md)。
-- 更新清单：[update.json](update.json)。
+本项目仅用于合法的安全研究、教学与授权测试。使用者需对自己的一切行为负责，严禁用于未授权目标。
