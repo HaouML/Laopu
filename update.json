@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 37,
-      "versionName": "3.3.2",
+      "versionCode": 38,
+      "versionName": "3.3.3",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.2/Laopu-3.3.2.apk",
-      "sha256": "c9e8a1e38ebe0a660e60bf70ca8db66b04f7284a1241c72dae1242bc25fa86b3",
-      "changelog": "- 修复 TV Be Gone 设备分类重复显示「吸尘器」的问题，新增「除尘器」分类\n- 关于页「关于老普 / 用户协议」两项行高统一\n- 全量逻辑自查：随机操作 120 次无崩溃、无插件错误\n- 稳定性与资源清理改进"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.3/Laopu-3.3.3.apk",
+      "sha256": "de8847686693d9f221a53b7d3bfa04ac59e9020337500752ea1a5a5a6bd71c6c",
+      "changelog": "- TV Be Gone 设备分类列表加入图标，视觉更贴近软件风格\n- 设备分类「吸尘器 / 除尘器」区分显示（3.3.2 修复延续）\n- 全量逻辑自查与稳定性改进"
     }
   },
-  "versionCode": 37,
-  "versionName": "3.3.2",
+  "versionCode": 38,
+  "versionName": "3.3.3",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.2/Laopu-3.3.2.apk",
-  "sha256": "c9e8a1e38ebe0a660e60bf70ca8db66b04f7284a1241c72dae1242bc25fa86b3",
-  "changelog": "- 修复 TV Be Gone 设备分类重复显示「吸尘器」的问题，新增「除尘器」分类\n- 关于页「关于老普 / 用户协议」两项行高统一\n- 全量逻辑自查：随机操作 120 次无崩溃、无插件错误\n- 稳定性与资源清理改进"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.3.3/Laopu-3.3.3.apk",
+  "sha256": "de8847686693d9f221a53b7d3bfa04ac59e9020337500752ea1a5a5a6bd71c6c",
+  "changelog": "- TV Be Gone 设备分类列表加入图标，视觉更贴近软件风格\n- 设备分类「吸尘器 / 除尘器」区分显示（3.3.2 修复延续）\n- 全量逻辑自查与稳定性改进"
 }
