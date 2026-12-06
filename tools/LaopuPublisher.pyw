@@ -10,6 +10,7 @@ import re
 import struct
 import sys
 import threading
+import time
 import tkinter as tk
 from tkinter import filedialog, messagebox, scrolledtext, ttk
 import urllib.request
@@ -130,8 +131,11 @@ def gh(method, url, token, body=None, raw=False, content_type="application/json"
             data = json.dumps(body, ensure_ascii=False).encode("utf-8")
             headers["Content-Type"] = "application/json; charset=utf-8"
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return r.status, r.read()
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return r.status, r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read()
 
 
 def sha256_file(path):
@@ -155,6 +159,7 @@ class App:
         self.vname_var = tk.StringVar(value="—")
         self.sha_var = tk.StringVar(value="—")
         self.mandatory = tk.BooleanVar(value=False)
+        self.channel = tk.StringVar(value="stable")
         self.build_ui()
 
     def load_token(self):
@@ -202,6 +207,18 @@ class App:
         ttk.Checkbutton(frm, text="强制更新（用户无法取消，检测到即强制安装）",
                         variable=self.mandatory).pack(anchor="w", pady=(8, 0))
 
+        chrow = ttk.Frame(frm)
+        chrow.pack(fill="x", pady=(6, 0))
+        ttk.Label(chrow, text="发布通道：").pack(side="left")
+        ttk.Radiobutton(chrow, text="稳定版 stable", value="stable",
+                        variable=self.channel).pack(side="left", padx=(6, 10))
+        ttk.Radiobutton(chrow, text="测试版 beta", value="beta",
+                        variable=self.channel).pack(side="left", padx=(0, 10))
+        ttk.Radiobutton(chrow, text="强制通道 forced", value="forced",
+                        variable=self.channel).pack(side="left")
+        ttk.Label(frm, text="提示：测试版 versionName 建议以 beta 结尾；强制通道独立于稳定/测试。",
+                  foreground="#7f8a9c").pack(anchor="w", pady=(2, 0))
+
         ttk.Label(frm, text="更新说明（每行一条）").pack(anchor="w", pady=(10, 2))
         self.changelog = scrolledtext.ScrolledText(frm, height=6, bg="#151922", fg="#dfe5ee",
                                                    insertbackground="#dfe5ee", relief="flat")
@@ -211,11 +228,41 @@ class App:
         ttk.Label(frm, text="GitHub Token（classic，需 repo 权限）").pack(anchor="w", pady=(10, 2))
         ttk.Entry(frm, textvariable=self.token_var, show="*").pack(fill="x")
 
+        agr = ttk.LabelFrame(frm, text="用户协议（发布后写入 agreement.json，客户端下次启动同步）", padding=10)
+        agr.pack(fill="x", pady=(8, 6))
+        ttk.Label(agr, text="协议正文").pack(anchor="w")
+        self.agreement_text = scrolledtext.ScrolledText(agr, height=8, bg="#151922", fg="#dfe5ee",
+                                                        insertbackground="#dfe5ee", relief="flat")
+        self.agreement_text.pack(fill="x", pady=(4, 6))
+        self.agreement_text.insert("1.0", "老普 用户协议与免责声明\n\n（在此粘贴或编辑协议正文）")
+        self.agreement_license = tk.StringVar(value="CC BY-NC 4.0")
+        lrow = ttk.Frame(agr)
+        lrow.pack(fill="x")
+        ttk.Label(lrow, text="许可证").pack(side="left")
+        ttk.Entry(lrow, textvariable=self.agreement_license, width=22).pack(side="left", padx=(6, 12))
+        ttk.Button(lrow, text="发布协议", command=self.publish_agreement).pack(side="left")
+
         btns = ttk.Frame(frm)
         btns.pack(fill="x", pady=(12, 6))
         self.publish_btn = ttk.Button(btns, text="发布到 GitHub", command=self.publish)
         self.publish_btn.pack(side="left")
         ttk.Button(btns, text="清空日志", command=lambda: self.log.delete("1.0", "end")).pack(side="left", padx=8)
+
+        ann = ttk.LabelFrame(frm, text="公告（单独发布，所有已安装客户端启动时会自动拉取）", padding=10)
+        ann.pack(fill="x", pady=(8, 6))
+        arow = ttk.Frame(ann)
+        arow.pack(fill="x")
+        ttk.Label(arow, text="标题").pack(side="left")
+        self.ann_title = tk.StringVar()
+        ttk.Entry(arow, textvariable=self.ann_title).pack(side="left", fill="x", expand=True, padx=(6, 12))
+        ttk.Label(arow, text="时间").pack(side="left")
+        self.ann_time = tk.StringVar(value=time.strftime("%Y-%m-%d %H:%M"))
+        ttk.Entry(arow, textvariable=self.ann_time, width=18).pack(side="left", padx=(6, 0))
+        self.ann_content = scrolledtext.ScrolledText(ann, height=4, bg="#151922", fg="#dfe5ee",
+                                                     insertbackground="#dfe5ee", relief="flat")
+        self.ann_content.pack(fill="x", pady=(8, 6))
+        self.ann_content.insert("1.0", "公告内容……")
+        ttk.Button(ann, text="发布公告", command=self.publish_announcement).pack(anchor="w")
 
         self.log = scrolledtext.ScrolledText(frm, height=12, bg="#0b0d11", fg="#9fe6a0",
                                              insertbackground="#dfe5ee", relief="flat")
@@ -225,6 +272,74 @@ class App:
         self.log.insert("end", text + "\n")
         self.log.see("end")
         self.root.update_idletasks()
+
+    def publish_announcement(self):
+        title = self.ann_title.get().strip()
+        content = self.ann_content.get("1.0", "end").strip()
+        when = self.ann_time.get().strip()
+        token = self.token_var.get().strip()
+        if not title or not content:
+            messagebox.showwarning("提示", "请填写公告标题和内容")
+            return
+        if not token:
+            messagebox.showwarning("提示", "请填写 GitHub Token")
+            return
+        def work():
+            try:
+                payload = json.dumps({
+                    "id": int(time.time() * 1000),
+                    "time": when or time.strftime("%Y-%m-%d %H:%M"),
+                    "title": title,
+                    "content": content,
+                }, ensure_ascii=False, indent=2).encode("utf-8")
+                sha = None
+                st, resp = gh("GET", API + "/repos/%s/%s/contents/announcement.json" % (OWNER, REPO), token)
+                if st == 200:
+                    sha = json.loads(resp.decode("utf-8")).get("sha")
+                body = {"message": "announcement: " + title, "content": base64.b64encode(payload).decode("ascii")}
+                if sha:
+                    body["sha"] = sha
+                st, resp = gh("PUT", API + "/repos/%s/%s/contents/announcement.json" % (OWNER, REPO), token, body)
+                if st in (200, 201):
+                    self.msg("公告已发布：" + title)
+                else:
+                    self.msg("公告发布失败：HTTP %s %s" % (st, resp[:200].decode("utf-8", "ignore")))
+            except Exception as e:
+                self.msg("公告发布异常：%s" % e)
+        threading.Thread(target=work, daemon=True).start()
+
+    def publish_agreement(self):
+        token = self.token_var.get().strip()
+        text = self.agreement_text.get("1.0", "end").strip()
+        if not token:
+            self.msg("请先填写 GitHub Token")
+            return
+        if len(text) < 50:
+            self.msg("协议正文太短")
+            return
+
+        def work():
+            try:
+                body = {"license": self.agreement_license.get().strip() or "CC BY-NC 4.0",
+                        "updated": time.strftime("%Y-%m-%d"),
+                        "text": text}
+                payload = json.dumps(body, ensure_ascii=False, indent=2).encode("utf-8")
+                url = "%s/repos/%s/%s/contents/agreement.json" % (API, OWNER, REPO)
+                status, resp = gh("GET", url, token)
+                sha = None
+                if status == 200:
+                    sha = json.loads(resp.decode("utf-8")).get("sha")
+                req = {"message": "update agreement", "content": base64.b64encode(payload).decode("ascii")}
+                if sha:
+                    req["sha"] = sha
+                gh("PUT", url, token, req)
+                self.msg("协议已发布：agreement.json（%d 字）" % len(text))
+            except urllib.error.HTTPError as e:
+                self.msg("协议发布失败 HTTP %s：%s" % (e.code, e.read().decode("utf-8", "replace")[:300]))
+            except Exception as e:
+                self.msg("协议发布失败：%s" % e)
+
+        threading.Thread(target=work, daemon=True).start()
 
     def pick_apk(self):
         path = filedialog.askopenfilename(title="选择要发布的 APK", filetypes=[("APK", "*.apk")])
@@ -257,14 +372,15 @@ class App:
             return
         changelog = self.changelog.get("1.0", "end").strip()
         self.publish_btn.config(state="disabled")
-        threading.Thread(target=self.do_publish, args=(apk, token, code, name, changelog, self.mandatory.get()),
+        ch = "forced" if self.mandatory.get() else self.channel.get()
+        threading.Thread(target=self.do_publish, args=(apk, token, code, name, changelog, self.mandatory.get(), ch),
                          daemon=True).start()
 
-    def do_publish(self, apk, token, code, name, changelog, mandatory):
+    def do_publish(self, apk, token, code, name, changelog, mandatory, channel="stable"):
         try:
             ver = str(name).strip()
             tag = "v" + ver
-            self.msg("开始发布 %s（versionCode=%s，强制=%s）" % (ver, code, mandatory))
+            self.msg("开始发布 %s（versionCode=%s，通道=%s，强制=%s）" % (ver, code, channel, mandatory))
             sha = sha256_file(apk)
             self.msg("SHA-256: " + sha)
 
@@ -294,14 +410,26 @@ class App:
                 "versionCode": int(code),
                 "versionName": ver,
                 "mandatory": bool(mandatory),
+                "channel": channel,
                 "url": url,
                 "sha256": sha,
                 "changelog": changelog,
             }
-            payload = json.dumps(manifest, ensure_ascii=False, indent=2).encode("utf-8")
 
             status, resp = gh("GET", "%s/repos/%s/%s/contents/update.json" % (API, OWNER, REPO), token)
             cur = json.loads(resp.decode("utf-8"))
+            try:
+                old = json.loads(base64.b64decode(cur["content"]).decode("utf-8"))
+            except Exception:
+                old = {}
+            channels = old.get("channels") if isinstance(old.get("channels"), dict) else {}
+            if "stable" not in channels and old.get("versionCode"):
+                channels["stable"] = {k: v for k, v in old.items() if k != "channels"}
+            channels[channel] = manifest
+            merged = {"schema": 2, "channels": channels}
+            if "stable" in channels:
+                merged.update({k: v for k, v in channels["stable"].items() if k != "channel"})
+            payload = json.dumps(merged, ensure_ascii=False, indent=2).encode("utf-8")
             body = {
                 "message": "update manifest to " + ver,
                 "content": base64.b64encode(payload).decode("ascii"),
