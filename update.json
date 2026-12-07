@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 66,
-      "versionName": "3.6.1",
+      "versionCode": 67,
+      "versionName": "3.6.2",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.6.1/Laopu-3.6.1.apk",
-      "sha256": "dcf72a2a5dd69e9f9b7a848a5c11ba41aeb8b73fe0f2a76202e4c721adbd2141",
-      "changelog": "- 修复更新下载反复重下：按 SHA 复用/清理断点缓存\n- 进度只增不回跳，切换镜像不再归零\n- 下载完成自动安装（系统安装器 + FileProvider）\n- 离开更新页不再中断下载，返回后自动继续安装"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.6.2/Laopu-3.6.2.apk",
+      "sha256": "899c9c991cc2a848ee7ec08f3d7fcf3ef1221b23b72ba50f4e9118a93b75ef22",
+      "changelog": "- 移除左右边缘滑动打开设置\n- 修复功能页顶部误触公告：仅横幅可见时响应\n- 保留首页横幅点击查看公告\n"
     }
   },
-  "versionCode": 66,
-  "versionName": "3.6.1",
+  "versionCode": 67,
+  "versionName": "3.6.2",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.6.1/Laopu-3.6.1.apk",
-  "sha256": "dcf72a2a5dd69e9f9b7a848a5c11ba41aeb8b73fe0f2a76202e4c721adbd2141",
-  "changelog": "- 修复更新下载反复重下：按 SHA 复用/清理断点缓存\n- 进度只增不回跳，切换镜像不再归零\n- 下载完成自动安装（系统安装器 + FileProvider）\n- 离开更新页不再中断下载，返回后自动继续安装"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.6.2/Laopu-3.6.2.apk",
+  "sha256": "899c9c991cc2a848ee7ec08f3d7fcf3ef1221b23b72ba50f4e9118a93b75ef22",
+  "changelog": "- 移除左右边缘滑动打开设置\n- 修复功能页顶部误触公告：仅横幅可见时响应\n- 保留首页横幅点击查看公告\n"
 }
