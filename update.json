@@ -2,20 +2,29 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 67,
-      "versionName": "3.6.2",
-      "mandatory": false,
+      "versionCode": 68,
+      "versionName": "3.7.0",
+      "mandatory": true,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.6.2/Laopu-3.6.2.apk",
-      "sha256": "899c9c991cc2a848ee7ec08f3d7fcf3ef1221b23b72ba50f4e9118a93b75ef22",
-      "changelog": "- 移除左右边缘滑动打开设置\n- 修复功能页顶部误触公告：仅横幅可见时响应\n- 保留首页横幅点击查看公告\n"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.0/Laopu-3.7.0.apk",
+      "sha256": "c54b1aafba7656ff90cecb15df30613d20eeb0eabc092b9f7f725539c3e0a548",
+      "changelog": "- 新增日志中心：崩溃自动收集并上传，关于页可手动上传日志\n- 修复蓝牙监听/录制无声：隐藏 SCO 接口不可用时回退公共接口\n- 降低 Wi-Fi / 蓝牙高频操作导致卡死黑屏的风险：BLE 广播间隔下限 50ms\n- 设置页新增「上传日志（反馈问题）」入口\n"
+    },
+    "forced": {
+      "versionCode": 68,
+      "versionName": "3.7.0",
+      "mandatory": true,
+      "channel": "stable",
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.0/Laopu-3.7.0.apk",
+      "sha256": "c54b1aafba7656ff90cecb15df30613d20eeb0eabc092b9f7f725539c3e0a548",
+      "changelog": "- 新增日志中心：崩溃自动收集并上传，关于页可手动上传日志\n- 修复蓝牙监听/录制无声：隐藏 SCO 接口不可用时回退公共接口\n- 降低 Wi-Fi / 蓝牙高频操作导致卡死黑屏的风险：BLE 广播间隔下限 50ms\n- 设置页新增「上传日志（反馈问题）」入口\n"
     }
   },
-  "versionCode": 67,
-  "versionName": "3.6.2",
-  "mandatory": false,
+  "versionCode": 68,
+  "versionName": "3.7.0",
+  "mandatory": true,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.6.2/Laopu-3.6.2.apk",
-  "sha256": "899c9c991cc2a848ee7ec08f3d7fcf3ef1221b23b72ba50f4e9118a93b75ef22",
-  "changelog": "- 移除左右边缘滑动打开设置\n- 修复功能页顶部误触公告：仅横幅可见时响应\n- 保留首页横幅点击查看公告\n"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.0/Laopu-3.7.0.apk",
+  "sha256": "c54b1aafba7656ff90cecb15df30613d20eeb0eabc092b9f7f725539c3e0a548",
+  "changelog": "- 新增日志中心：崩溃自动收集并上传，关于页可手动上传日志\n- 修复蓝牙监听/录制无声：隐藏 SCO 接口不可用时回退公共接口\n- 降低 Wi-Fi / 蓝牙高频操作导致卡死黑屏的风险：BLE 广播间隔下限 50ms\n- 设置页新增「上传日志（反馈问题）」入口\n"
 }
