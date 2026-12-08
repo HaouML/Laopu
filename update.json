@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 94,
-      "versionName": "3.7.25",
+      "versionCode": 95,
+      "versionName": "3.7.26",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.25/Laopu-3.7.25.apk",
-      "sha256": "b17205a506fede58113d790e60da92c3060f36ef23167646108dd22328af4a3c",
-      "changelog": "- 协议页排版重做：标题 26sp、正文 15sp、行距与留白加大、26dp 圆角\n- 修复协议页副标题乱码（开始使用前，请阅读并同意以下条款）\n- 同意/退出按钮字号 15sp、高度 50dp，与 MD3 主界面一致\n- 运行日志页、主题商店、更新页维持 MD3 令牌\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.26/Laopu-3.7.26.apk",
+      "sha256": "84dcbb94b49504985e51103aaa0c150a011f4d43122072cb197b350b04f36030",
+      "changelog": "- 公告改为通知栏提醒：新公告不再以弹窗打断当前操作，点通知进应用\n- 「关于 → 公告中心」仍可查看全部历史公告\n- 协议页 MD3 排版（26sp 标题 / 15sp 正文 / 26dp 圆角）保持\n- 运行日志页、主题商店、更新页维持 MD3 令牌\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
     }
   },
-  "versionCode": 94,
-  "versionName": "3.7.25",
+  "versionCode": 95,
+  "versionName": "3.7.26",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.25/Laopu-3.7.25.apk",
-  "sha256": "b17205a506fede58113d790e60da92c3060f36ef23167646108dd22328af4a3c",
-  "changelog": "- 协议页排版重做：标题 26sp、正文 15sp、行距与留白加大、26dp 圆角\n- 修复协议页副标题乱码（开始使用前，请阅读并同意以下条款）\n- 同意/退出按钮字号 15sp、高度 50dp，与 MD3 主界面一致\n- 运行日志页、主题商店、更新页维持 MD3 令牌\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.26/Laopu-3.7.26.apk",
+  "sha256": "84dcbb94b49504985e51103aaa0c150a011f4d43122072cb197b350b04f36030",
+  "changelog": "- 公告改为通知栏提醒：新公告不再以弹窗打断当前操作，点通知进应用\n- 「关于 → 公告中心」仍可查看全部历史公告\n- 协议页 MD3 排版（26sp 标题 / 15sp 正文 / 26dp 圆角）保持\n- 运行日志页、主题商店、更新页维持 MD3 令牌\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
 }
