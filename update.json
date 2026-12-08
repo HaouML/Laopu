@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 87,
-      "versionName": "3.7.18",
+      "versionCode": 89,
+      "versionName": "3.7.20",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.18/Laopu-3.7.18.apk",
-      "sha256": "7a93383e419acbd0485ad0d7ac51cfeebb6e61905a4f9b527eb50f4d4957599b",
-      "changelog": "- 更新页 / 协议门禁 / 主题商店接入 MD3 令牌：26dp 圆角、按强调色生成的表面与描边\n- 主题商店按钮、色板、输入框统一为 MD3 组件样式\n- 公告投放继续只在首页展示，切页时自动挂起\n- Wallhaven 搜索改为镜像优先（AllOrigins 可用），搜索成功后自动下载预览\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.20/Laopu-3.7.20.apk",
+      "sha256": "82b2d34d5a5b7de77b4a900cb8905bc992a636a861cabea12f565929c51f67cc",
+      "changelog": "- 主题商店壁纸下载改走多级图片代理，缓解 w.wallhaven.cc 直连超时\n- Wallhaven 搜索镜像重排并延长超时，失败时给出明确提示\n- 更新页 / 协议门禁 / 主题商店统一 MD3 令牌与 26dp 圆角\n- 公告仍只在首页投放，切页自动挂起\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
     }
   },
-  "versionCode": 87,
-  "versionName": "3.7.18",
+  "versionCode": 89,
+  "versionName": "3.7.20",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.18/Laopu-3.7.18.apk",
-  "sha256": "7a93383e419acbd0485ad0d7ac51cfeebb6e61905a4f9b527eb50f4d4957599b",
-  "changelog": "- 更新页 / 协议门禁 / 主题商店接入 MD3 令牌：26dp 圆角、按强调色生成的表面与描边\n- 主题商店按钮、色板、输入框统一为 MD3 组件样式\n- 公告投放继续只在首页展示，切页时自动挂起\n- Wallhaven 搜索改为镜像优先（AllOrigins 可用），搜索成功后自动下载预览\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.20/Laopu-3.7.20.apk",
+  "sha256": "82b2d34d5a5b7de77b4a900cb8905bc992a636a861cabea12f565929c51f67cc",
+  "changelog": "- 主题商店壁纸下载改走多级图片代理，缓解 w.wallhaven.cc 直连超时\n- Wallhaven 搜索镜像重排并延长超时，失败时给出明确提示\n- 更新页 / 协议门禁 / 主题商店统一 MD3 令牌与 26dp 圆角\n- 公告仍只在首页投放，切页自动挂起\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
 }
