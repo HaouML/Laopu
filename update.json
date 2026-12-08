@@ -9,15 +9,6 @@
       "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.14/Laopu-3.7.14.apk",
       "sha256": "55b7849df27f21026bd138ad400260377d0e6189baf48d1c977eb847cfcc88b6",
       "changelog": "- 公告中心回归：关于 →「公告中心」查看历史公告\n- 移除首页漂浮壁纸浮层，自定义壁纸改为整页背景\n- 主题商店改为功能插件（其他 → 主题商店），支持强调色、深浅模式与壁纸\n- 壁纸压暗与模糊调优，提升文字可读性\n- 首页搜索胶囊暂撤，待研究原版源码后再做\n- 保留权限前置、协议门禁、弹窗串行与更新校验"
-    },
-    "forced": {
-      "versionCode": 68,
-      "versionName": "3.7.0",
-      "mandatory": true,
-      "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.0/Laopu-3.7.0.apk",
-      "sha256": "c54b1aafba7656ff90cecb15df30613d20eeb0eabc092b9f7f725539c3e0a548",
-      "changelog": "- 新增日志中心：崩溃自动收集并上传，关于页可手动上传日志\n- 修复蓝牙监听/录制无声：隐藏 SCO 接口不可用时回退公共接口\n- 降低 Wi-Fi / 蓝牙高频操作导致卡死黑屏的风险：BLE 广播间隔下限 50ms\n- 设置页新增「上传日志（反馈问题）」入口\n"
     }
   },
   "versionCode": 83,
