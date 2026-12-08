@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 90,
-      "versionName": "3.7.21",
+      "versionCode": 91,
+      "versionName": "3.7.22",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.21/Laopu-3.7.21.apk",
-      "sha256": "75aa9ff6ba0c9ba174e5104afbb551fce3c5e5f70a69051c6c803f139279c02b",
-      "changelog": "- 图片搜索改用必应图片（国内可直连），搜到后自动下载并在预览区显示\n- 壁纸下载保留多级图片代理，直连失败时自动回退\n- 搜索镜像超时延长，失败提示更明确\n- 更新页 / 协议门禁 / 主题商店维持 MD3 令牌与 26dp 圆角\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.22/Laopu-3.7.22.apk",
+      "sha256": "10283b85ba375d68831c059dc535d9d4b05edbc4ff7df233d5a7bac7d9625c8c",
+      "changelog": "- 图片搜索改为结果列表：先列出候选图片（含来源域名），点选后再下载预览\n- 结果列表使用深色 MD3 风格弹窗，过滤无意义的资料站图片\n- 壁纸下载保留多级代理与直连回退\n- 主题商店、更新页、协议门禁维持 MD3 令牌与 26dp 圆角\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
     }
   },
-  "versionCode": 90,
-  "versionName": "3.7.21",
+  "versionCode": 91,
+  "versionName": "3.7.22",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.21/Laopu-3.7.21.apk",
-  "sha256": "75aa9ff6ba0c9ba174e5104afbb551fce3c5e5f70a69051c6c803f139279c02b",
-  "changelog": "- 图片搜索改用必应图片（国内可直连），搜到后自动下载并在预览区显示\n- 壁纸下载保留多级图片代理，直连失败时自动回退\n- 搜索镜像超时延长，失败提示更明确\n- 更新页 / 协议门禁 / 主题商店维持 MD3 令牌与 26dp 圆角\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.22/Laopu-3.7.22.apk",
+  "sha256": "10283b85ba375d68831c059dc535d9d4b05edbc4ff7df233d5a7bac7d9625c8c",
+  "changelog": "- 图片搜索改为结果列表：先列出候选图片（含来源域名），点选后再下载预览\n- 结果列表使用深色 MD3 风格弹窗，过滤无意义的资料站图片\n- 壁纸下载保留多级代理与直连回退\n- 主题商店、更新页、协议门禁维持 MD3 令牌与 26dp 圆角\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
 }
