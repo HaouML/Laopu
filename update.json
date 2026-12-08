@@ -2,20 +2,20 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "versionCode": 91,
-      "versionName": "3.7.22",
+      "versionCode": 93,
+      "versionName": "3.7.24",
       "mandatory": false,
       "channel": "stable",
-      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.22/Laopu-3.7.22.apk",
-      "sha256": "10283b85ba375d68831c059dc535d9d4b05edbc4ff7df233d5a7bac7d9625c8c",
-      "changelog": "- 图片搜索改为结果列表：先列出候选图片（含来源域名），点选后再下载预览\n- 结果列表使用深色 MD3 风格弹窗，过滤无意义的资料站图片\n- 壁纸下载保留多级代理与直连回退\n- 主题商店、更新页、协议门禁维持 MD3 令牌与 26dp 圆角\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
+      "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.24/Laopu-3.7.24.apk",
+      "sha256": "41d26c27ce5a7ad4cdf676ef82f916011b29072f73dce616c3c398a2c0085d08",
+      "changelog": "- 新增「运行日志」页：MD3 深色界面，可复制 / 清空 / 上传日志\n- 图片下载失败自动顺延下一张候选，不再直接报错\n- 结果列表继续过滤资料站图片，深色选择弹窗\n- 主题商店、更新页、协议门禁维持 MD3 令牌与 26dp 圆角\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
     }
   },
-  "versionCode": 91,
-  "versionName": "3.7.22",
+  "versionCode": 93,
+  "versionName": "3.7.24",
   "mandatory": false,
   "channel": "stable",
-  "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.22/Laopu-3.7.22.apk",
-  "sha256": "10283b85ba375d68831c059dc535d9d4b05edbc4ff7df233d5a7bac7d9625c8c",
-  "changelog": "- 图片搜索改为结果列表：先列出候选图片（含来源域名），点选后再下载预览\n- 结果列表使用深色 MD3 风格弹窗，过滤无意义的资料站图片\n- 壁纸下载保留多级代理与直连回退\n- 主题商店、更新页、协议门禁维持 MD3 令牌与 26dp 圆角\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
+  "url": "https://github.com/HaouML/Laopu/releases/download/v3.7.24/Laopu-3.7.24.apk",
+  "sha256": "41d26c27ce5a7ad4cdf676ef82f916011b29072f73dce616c3c398a2c0085d08",
+  "changelog": "- 新增「运行日志」页：MD3 深色界面，可复制 / 清空 / 上传日志\n- 图片下载失败自动顺延下一张候选，不再直接报错\n- 结果列表继续过滤资料站图片，深色选择弹窗\n- 主题商店、更新页、协议门禁维持 MD3 令牌与 26dp 圆角\n- 保留主题商店插件、公告中心入口、权限前置与更新校验"
 }
